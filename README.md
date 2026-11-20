@@ -4,7 +4,7 @@
 
 **Software Engineering Student | Aspiring Software Developer**
 
-Interested in AI, Machine Learning, Data Analytics, and Software Development.
+Interested in Data Analytics, Software Development and Game Development 
 
 </div>
 
