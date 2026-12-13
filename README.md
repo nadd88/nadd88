@@ -1,21 +1,14 @@
-<div align="center">
 
-# Hi, I'm Nada Ali 👋
+# Hi, I'm Nada!!
 
 **Software Engineering Student | Aspiring Software Developer**
 
 Interested in Data Analytics, Software Development and Game Development 
 
-</div>
-
 <img align="right" src="https://media.giphy.com/media/1XP0iY1vZuSVXxQbyi/giphy.gif" width="350" alt="Arlecchino from Genshin Impact" />
 
 ### 🚀 About Me
-
-- 💻 Building projects and exploring new technologies
-- 🤖 Interested in AI, ML, and data-driven applications
-- 🎮 Exploring game development
-- 🌱 Always learning and improving
+Currently building different project and exploring new technologies :D, and learning along the way
 
 <br clear="right"/>
 
