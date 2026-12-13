@@ -5,8 +5,6 @@
 
 Interested in Data Analytics, Software Development and Game Development 
 
-<img align="right" src="https://media.giphy.com/media/1XP0iY1vZuSVXxQbyi/giphy.gif" width="350" alt="Arlecchino from Genshin Impact" />
-
 ### 🚀 About Me
 Currently building different project and exploring new technologies :D, and learning along the way
 
