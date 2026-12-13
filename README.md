@@ -1,6 +1,6 @@
 
 # Hi, I'm Nada!!
-Im a software engineering student who's interested in game development, full stack development and data analytics. currently building different projectS and exploring new technologies :D, and learning along the way
+Im a software engineering student who's interested in game development, full stack development and data analytics. currently building different projects, exploring new technologies, and learning along the way :D
 
 ### 🛠️ Tech Stack
 
