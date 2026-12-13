@@ -1,14 +1,6 @@
 
 # Hi, I'm Nada!!
-
-**Software Engineering Student | Aspiring Software Developer**
-
-Interested in Data Analytics, Software Development and Game Development 
-
-### 🚀 About Me
-Currently building different project and exploring new technologies :D, and learning along the way
-
-<br clear="right"/>
+Im a software engineering student who's interested in game development, full stack development and data analytics. currently building different project and exploring new technologies :D, and learning along the way
 
 ### 🛠️ Tech Stack
 
